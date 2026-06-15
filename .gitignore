@@ -1,0 +1,11 @@
+# Compiled binaries
+/gotalkd
+/talktest
+
+# Go
+*.exe
+*.test
+*.out
+
+# VS Code
+.vscode/
