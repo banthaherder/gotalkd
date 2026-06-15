@@ -1,0 +1,19 @@
+.gitignore
+  s_e852fd28872709::t_e0dd1f9c7e34a7 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "6dd3a75dec911410e3cc1399ebf6e5146773552c",
+  "prompts": {},
+  "sessions": {
+    "s_e852fd28872709": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e1d93890-5d74-4981-b864-36dbf43ee971",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Dawson Mortenson <dawson@banthacloud.com>"
+    }
+  }
+}
